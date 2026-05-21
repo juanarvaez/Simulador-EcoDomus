@@ -25,7 +25,7 @@ public class Actuador extends DispositivoBasico implements Conectable {
         // En lugar de repetir el código del padre para cambiar el estado, se invoca directamente
         super.encender(); 
         // Y se le agrega el comportamiento extra del hijo
-        System.out.println("   -> [ADVERTENCIA] Consumo energetico subiendo en " + consumoWatts + "W.");
+        System.out.println("   -> [ADVERTENCIA] Consumo ennnergetico subiendo en " + consumoWatts + "W.");
     }
 
     @Override
